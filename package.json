@@ -1,0 +1,15 @@
+{
+  "name": "elfen-lied-dmc-web",
+  "version": "1.0.0",
+  "description": "Elfen Lied web action game with easy local hosting.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

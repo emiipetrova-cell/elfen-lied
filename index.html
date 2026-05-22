@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>elfen lied</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>elfen lied</h1>
+      <p>Use Lucy's vectors to tear through enemies, build style, and unleash Vibration Mode.</p>
+    </header>
+
+    <main>
+      <section class="game-panel">
+        <canvas id="gameCanvas" width="1280" height="720"></canvas>
+        <div class="hud" id="hud"></div>
+      </section>
+
+      <section class="controls-panel">
+        <div class="menu" id="menu">
+          <h2>Choose Your Character</h2>
+          <div class="character-grid" id="characterGrid"></div>
+          <div class="map-panel" id="mapPanel">
+            <h3>Mission Map</h3>
+            <div class="map-canvas-wrapper">
+              <canvas id="mapCanvas" width="320" height="260"></canvas>
+              <div class="map-grid" id="mapGrid"></div>
+            </div>
+          </div>
+          <div class="selection-summary" id="selectionSummary">
+            <h3>Ready to Deploy</h3>
+            <p>Select a character and mission, then press Start.</p>
+            <button id="startButton" type="button">Start Mission</button>
+          </div>
+          <div class="menu-notes">
+            <p>Controls:</p>
+            <ul>
+              <li>W/A/S/D: Move</li>
+              <li>Left Click: Melee strike</li>
+              <li>Right Click: Vector Snatch</li>
+              <li>E: Vibration Mode</li>
+              <li>Q: Switch Form</li>
+              <li>Esc: Pause/Menu</li>
+            </ul>
+          </div>
+        </div>
+        <div class="status" id="status"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
